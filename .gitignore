@@ -1,0 +1,19 @@
+# Assembler / emulator outputs
+*.obj
+*.o
+*.exe
+*.com
+*.bin
+*.lst
+*.map
+*.sym
+*.dbg
+*.bak
+*.tmp
+
+# Editor / operating-system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
